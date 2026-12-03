@@ -1,5 +1,11 @@
 # Cálculo Numérico — UNIFESP (2026/2)
 
+## Literatura Matemática
+
+> *"Um matemático, tal como um pintor ou um poeta, é um criador de padrões. Se os padrões do matemático são mais permanentes do que os daqueles, é porque são formados por ideias. Um pintor cria padrões com formas e cores, um poeta com palavras. Uma pintura pode dar corpo a uma 'ideia', mas essa ideia é frequentemente um lugar comum e sem importância. Em poesia, as ideias são bem mais importantes. [...] Por seu lado, o matemático não tem outro material com que trabalhar a não ser ideias e, portanto, é provável que os seus padrões sejam mais permanentes, uma vez que as ideias se desgastam menos do que as palavras com o tempo. Os padrões dos matemáticos, tal como os dos pintores ou dos poetas, devem ser belos; as ideias, como as cores ou as palavras, devem encaixar de um modo harmonioso. A beleza é o primeiro teste: não existe lugar permanente no mundo para matemática feia."*
+>
+> — **G. H. Hardy**, *Em Defesa de um Matemático* (*A Mathematician's Apology*, 1940, Seção 10)
+
 Repositório com os notebooks, listas de exercícios, aulas práticas e tarefas investigativas desenvolvidas na disciplina de **Cálculo Numérico** (UNIFESP, 2026/2) em Python.
 
 ---
